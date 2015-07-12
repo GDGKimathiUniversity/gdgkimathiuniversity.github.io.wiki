@@ -4,6 +4,7 @@ Welcome to the gdgkimathiuniversity.github.io wiki!
 This is a hackpad for the official website and the roadmap.
 
 We will cover the following:
+
 1. Roadmap
 2. UI/UX
 3. Integration
